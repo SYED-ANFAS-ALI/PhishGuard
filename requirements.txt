@@ -1,0 +1,9 @@
+scikit-learn
+pandas
+numpy
+joblib
+flask
+flask-cors
+tldextract
+requests
+gunicorn==21.2.0
